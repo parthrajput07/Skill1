@@ -1,0 +1,124 @@
+/* Reset & Base */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+}
+.nav-links a.signup {
+  background: #4c8bf5;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+  background: #eef3fc;
+}
+.hero-text {
+  max-width: 500px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.tagline {
+  margin: 0.5rem 0 1.5rem;
+  font-size: 1.1rem;
+}
+.hero-buttons .btn {
+  padding: 0.7rem 1.2rem;
+  margin-right: 0.5rem;
+  background: #4c8bf5;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn.outline {
+  background: white;
+  color: #4c8bf5;
+  border: 2px solid #4c8bf5;
+}
+.hero-illustration img.hero-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Sections */
+section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.how-it-works .steps,
+.available-skills .skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.step, .skill-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.skill-card {
+  font-weight: bold;
+}
+
+/* Reviews */
+.review-box {
+  background: white;
+  display: inline-block;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  margin-top: 1rem;
+}
+.stars {
+  color: gold;
+  font-size: 1.2rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+/* Footer */
+.footer {
+  background: #333;
+  color: #eee;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
